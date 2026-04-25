@@ -1,4 +1,4 @@
-# HR Global-Analytics-Dashboard
+# Global HR-Analytics-Dashboard
 <img width="882" height="506" alt="Global HR Analytics Dashboard" src="https://github.com/user-attachments/assets/595b47ff-fce6-4d2d-b7c3-7c064d409b69" />
 
 
